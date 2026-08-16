@@ -1,0 +1,176 @@
+/***********PORTFOLIO WEB**********/
+
+#containerPortfolioWeb {
+	display: none;
+	justify-content: center;
+	height: 100vh;
+	overflow: hidden;
+}
+
+#containerPortfolioWeb.visible {
+	display: flex;
+}
+
+#backgroundPortfolioWeb {
+	font-family: "Roboto", sans-serif;
+	width: 95%;
+	height: 100vh;
+	display: flex;
+	flex-direction: column;
+	text-align: center;
+	overflow-y: auto;
+}
+
+#backgroundPortfolioWeb > h1 {
+	font-family: "Indie Flower", cursive;
+	color: #0088CE;
+	font-size: clamp(2rem, 3vw, 2.5rem);
+	margin-bottom: 0.5vh;
+}
+
+#backgroundPortfolioWeb h2 {
+	font-family: "Indie Flower", cursive;
+	color: #0088CE;
+	font-size: clamp(1.1rem, 4vw, 1.4rem);
+	line-height: 4vh;
+}
+
+#backgroundPortfolioWeb p {
+	text-align: justify;
+	font-weight: 200;
+	font-size: clamp(0.4rem, 5vw, 0.7rem);
+}
+
+#backgroundPortfolioWeb a {
+	font-weight: 200;
+	background-color: #0088CE;
+    color: white;
+    padding: 0.5vw;
+    text-decoration: none;
+    display: block;
+    margin-top: auto;
+    border-radius: 8px;
+    font-size: clamp(0.4rem, 5vw, 0.7rem);
+}
+
+#backgroundPortfolioWeb a:hover {
+	color: black;
+    background-color: rgb(249, 204, 0);
+    box-shadow: 3px 3px 3px rgba(0, 0, 0, 0.2);
+}
+
+.rowPortfolioWeb {
+	display: flex;
+	align-items: stretch;
+	gap: 2vw;
+}
+
+.rowPortfolioWeb div {
+	padding: 0.5em;
+	width: 33%;
+	flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+iframe {
+    width: 100%;
+    height: 25vh;
+}
+
+#contacolor {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+}
+
+#contacolor > img {
+    width: 25%;
+}
+
+/***********RESOLUTION 1024PX PORTFOLIO WEB**********/
+
+@media(max-width: 1024px) {
+
+	#containerPortfolioWeb {
+		overflow: visible;
+	}
+
+	#backgroundPortfolioWeb {
+		overflow-y: visible;
+	}
+
+	.rowPortfolioWeb {
+		flex-direction: column;
+		align-items: center;
+	}
+
+	.rowPortfolioWeb div {
+		width: 100%;
+		padding: 0;
+		padding-top: 5vh;
+		width: 80%;
+		display: flex;
+		align-items: center;
+		flex-direction: column;
+	}
+
+	iframe {
+	    width: 70%;
+	    height: 40vh;
+	}
+
+	#backgroundPortfolioWeb a {
+		width: 40%;
+	}
+
+	#contacolor {
+	    width: 80%;
+	    margin-bottom: 5vh;
+	}
+
+	#contacolor > img {
+	    width: 35%;
+	}
+
+}
+
+/***********RESOLUTION 768PX PORTFOLIO WEB**********/
+
+@media(max-width: 768px) {
+
+	iframe {
+	    width: 100%;
+	    height: 40vh;
+	}
+
+	#backgroundPortfolioWeb a {
+		width: 60%;
+	}
+
+	#contacolor > img {
+	    width: 45%;
+	}
+
+}
+
+/***********RESOLUTION 425PX PORTFOLIO WEB**********/
+
+@media(max-width: 425px) {
+
+	iframe {
+	    height: 20vh;
+	}
+
+	#backgroundPortfolioWeb a {
+		width: 80%;
+	}
+
+	#contacolor > img {
+	    width: 65%;
+	}
+
+}
+
+

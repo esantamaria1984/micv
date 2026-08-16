@@ -1,254 +1,235 @@
 <!DOCTYPE html>
-<html lang="es">
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Curriculum y Porfolio Eloy Santamaría</title>
-    <link rel="stylesheet" href="views/css/indexDesktop.css">
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>CV Eloy Santamaría</title>
+	<link rel="stylesheet" type="text/css" href="views/css/menu.css">
+	<link rel="stylesheet" type="text/css" href="views/css/quien-soy.css">
+	<link rel="stylesheet" type="text/css" href="views/css/mi-curriculum.css">
+	<link rel="stylesheet" type="text/css" href="views/css/portfolio-web.css">
 </head>
 <body>
 
-    <!--***************************MENÚ*****************************-->
+	<!--***********MENÚ************-->
 
-    <div id="containerMenu">
-        <img src="views/img/fotoEloy.jpg" alt="Eloy Santamaría Chamorro" id="fotoEloyMenu">
-        <p>Eloy Santamaría Chamorro</p>
-        <ul>
-            <li id="whoIAm">Quién soy</li>
-            <li id="myCV">Mi Curriculum</li>
-            <li>
-                <span id="portfolio">Portfolio</span>
-                <ul id="submenu">
-                    <li id="webDeveloper">Desarrollo Web</li>
-                    <li id= "graphicDesign">Diseño Gráfico</li>
-                </ul>
-            </li>
-        </ul>
-    </div>
+	<nav id="containerMenu">
+		<div id="mobileHeader">
+	        <span id="hamburger">☰</span>
+	    </div>
+		<img src="views/img/fotoEloy.jpg" alt="Foto Eloy Santamaría" id="photoEloy">
+		<p>Eloy Santamaría Chamorro</p>
+		<ul id="mainMenu">
+			<li id="whoIAm">Quién soy</li>
+			<li id="myCV">Mi Curriculum</li>
+			<li>
+				<span id="portfolio">Portfolio</span>
+				<ul id="submenu">
+					<li id="webDeveloper">Desarrollo Web</li>
+					<li id="graphicDesign">Diseño Gráfico</li>
+				</ul>
+			</li>
+		</ul>
+	</nav>
 
-    <!--***************************VIEW*****************************-->
+	<!--***********QUIEN SOY************-->
 
-    <div id="containerView">
+	<div id="containerWhoIAm" class="visible">
+		<div id="backgroundWhoIAm">
+			<div id="letterWhoIAm">
+				<h1>Quién Soy</h1>
+				<p>Soy Eloy Santamaría Chamorro, diseñador gráfico y desarrollador web con más de 20 años de experiencia en el sector de las Artes Gráficas y un año de recorrido en el mundo del desarrollo web.</p>
+				<p>Durante mi trayectoria he ayudado a empresas y profesionales a comunicar sus ideas visualmente y a encontrar soluciones creativas desde una empresa de origen familiar. Siempre he creído en el trabajo en equipo, la fidelidad profesional y la importancia de seguir aprendiendo y evolucionando.</p>
+				<p>Me especializo en diseño gráfico y desarrollo de aplicaciones web, tanto en el frontend como en el backend, utilizando tecnologías como PHP, JavaScript, HTML, CSS, Laravel y Symfony.</p>
+				<p>Estoy disponible de manera inmediata y me adapto fácilmente a cualquier modalidad de trabajo o franja horaria. En este espacio encontrarás mi currículum y una selección de trabajos de diseño gráfico y desarrollo web.</p>
+				<p>Si estás buscando una persona comprometida, creativa y con muchas ganas de seguir creciendo, estaré encantado de hablar contigo.</p>
+				<p>Eloy Santamaría</p>
+			</div>
+		</div>
+	</div>
 
-        <!--********************QUIEN SOY**********************-->
+	<!--***********MI CURRICULUM************-->
 
-        <div id="backgroundWhoIAm" class="visible">
-            <div id="letterWhoIAm">
-                <h1>Quién soy</h1>
-                <p>Soy Eloy Santamaría Chamorro, diseñador gráfico y desarrollador web con más de 20 años de experiencia en el 
-                    sector de las Artes Gráficas y un año de recorrido en el mundo del desarrollo web.
-                </p>
-                <p>Durante mi trayectoria he ayudado a empresas y profesionales a comunicar sus ideas visualmente y a encontrar 
-                    soluciones creativas desde una empresa de origen familiar. Siempre he creído en el trabajo en equipo, la fidelidad 
-                    profesional y la importancia de seguir aprendiendo y evolucionando.
-                </p>
-                <p>
-                    Me especializo en diseño gráfico y desarrollo de aplicaciones web, tanto en el frontend como en el backend, utilizando 
-                    tecnologías como PHP, JavaScript, HTML, CSS, Laravel y Symfony.
-                </p>
-                <p>
-                    Estoy disponible de manera inmediata y me adapto fácilmente a cualquier modalidad de trabajo o franja horaria. 
-                    En este espacio encontrarás mi currículum y una selección de trabajos de diseño gráfico y desarrollo web.
-                </p>
-                <p>Si estás buscando una persona comprometida, creativa y con muchas ganas de seguir creciendo, estaré encantado de hablar contigo.</p>
-                <p>Eloy Santamaría</p>
-            </div>
-        </div>
+	<div id="containerMyCV">
+		<div id="backgroundMyCV">
+			<div id="titleMyCV">
+				<h1>Eloy Santamaría</h1>
+				<h2>Desarrollador Web Full Stack PHP · Laravel · Symfony · JavaScript · WordPress</h2>
+			</div>	
+			<div id="containerDataMyCV">
+				<div id="column1DataMyCV">
+					<div id="containerColumn1DataMyCV">
+						<h3>CONTACTO</h3>
+						<ul>
+							<li>28945 - Fuenlabrada (Madrid)</li>
+							<li>Tel.: 656 34 60 23</li>
+							<li>email: esantamaria1984@gmail.com</li>
+						</ul>
+						<h3>EDUCACIÓN</h3>
+						<ul>
+							<li><span>Grado Medio en Equipos Electrónicos de Consumo</span><br>IES Salvador Allende (2007)</li>
+							<li><span>Grado Superior en Desarrollo de Aplicaciones Web</span><br>Ilerna (2025)</li>
+							<li><span>Desarrollo de Videojuegos y Realidad Virtual con Unity 3D</span><br>CRN de Desarrollo Informático y Comunicaciones (2025)</li>
+							<li><span>Ingles B1</span><br>Escuela Oficial de Idiomas</li>
+						</ul>
+						<div id="containerSubcolumnsDataMyCV">
+							<div id="subcolumn1DataMyCV">
+								<h3>TECNOLOGÍAS</h3>
+								<ul>
+									<li>Adobe Photoshop</li>
+									<li>Adobe Illustrator</li>
+									<li>Adobe Indesign</li>
+									<li>Adobe Premiere</li>
+									<li>QuarkXPress</li>
+									<li>HTML</li>
+									<li>CSS</li>
+									<li>Javascript</li>
+									<li>JQuery</li>
+									<li>PHP</li>
+									<li>Laravel</li>
+									<li>Symfony</li>
+									<li>React</li>
+									<li>Wordpress</li>
+									<li>Git</li>
+									<li>Unity 3D</li>
+									<li>C#</li>
+									<li>MySQL</li>
+									<li>Bases de datos relacionales</li>
+									<li>Diseño de bases de datos</li>
+									<li>SQL</li>
+								</ul>
+								<h3>COMPETENCIAS PROFESIONALES</h3>
+								<ul>
+									<li>Trabajo en equipo</li>
+									<li>Aprendizaje rápido</li>
+									<li>Adaptabilidad</li>
+									<li>Resolución de problemas</li>
+									<li>Gestión de proyectos</li>
+									<li>Atención al detalle</li>
+									<li>Trabajo bajo presión</li>
+								</ul>
+							</div>
+							<div id="subcolumn2DataMyCV">
+								<h3>PROYECTOS</h3>
+								<h4>Aplicación Gestión de Presupuestos</h4>
+								<ul>
+									<li>PHP</li>
+									<li>Laravel</li>
+									<li>MySQL</li>
+									<li>HTML5</li>
+									<li>CSS3</li>
+									<li>JavaScript</li>
+									<li>Arquitectura MVC</li>
+								</ul>
+								<h4>Aplicación de Gestión de Prácticas Empresariales</h4>
+								<ul>
+									<li>Laravel</li>
+									<li>PHP</li>
+									<li>MySQL</li>
+									<li>HTML5</li>
+									<li>CSS3</li>
+									<li>JavaScript</li>
+									<li>CRUD</li>
+									<li>Autenticación de usuarios</li>
+									<li>Responsive Design</li>
+								</ul>
+								<h4>Aplicación de Gestión de Restaurantes</h4>
+								<ul>
+									<li>Symfony</li>
+									<li>PHP</li>
+									<li>MySQL</li>
+									<li>HTML5</li>
+									<li>CSS3</li>
+									<li>JavaScript</li>
+									<li>CRUD</li>
+									<li>Autenticación de usuarios</li>
+									<li>Responsive Design</li>
+								</ul>
+							</div>	
+						</div>	
+					</div>	
+				</div>		
+				<div id="column2DataMyCV">
+					<div id="containerColumn2DataMyCV">
+						<h3>ACERCA DE MÍ</h3>
+						<p>Desarrollador Web Full Stack y Diseñador Gráfico Senior con más de 20 años de experiencia en proyectos digitales y artes gráficas. Especializado en PHP, Laravel, Symfony, JavaScript, HTML5, CSS3, WordPress y desarrollo de aplicaciones web responsive. Experiencia en frontend y backend, desarrollo de aplicaciones de gestión, diseño web y trabajo en entornos colaborativos.</p>
+						<h3>EXPERIENCIA LABORAL</h3>
+						<h4><span>Color Digital Santamaría S.L.</span> 2003 - 2025</h4>
+						<h5>Diseñador Gráfico Senior y Desarrollador Web</h5>
+						<p>Evolución profesional desde funciones de diseño gráfico y producción digital hasta el desarrollo de aplicaciones web y soluciones digitales orientadas a la gestión empresarial</p>
+						<h6>Funciones:</h6>
+						<ul>
+							<li>Diseño y maquetación de material gráfico y editorial: libros, revistas, catálogos y elementos publicitarios.</li>
+							<li>Desarrollo y mantenimiento de sitios web en WordPress, incluyendo personalización de temas y diseño responsive.</li>
+							<li>Desarrollo de landing pages utilizando HTML5, CSS3 y JavaScript, optimizadas para dispositivos móviles.</li>
+							<li>Desarrollo de una aplicación web de gestión de presupuestos utilizando PHP, Laravel, MySQL, HTML5, CSS3 y JavaScript, implementado arquitectura MVC y diseño responsive.</li>
+							<li>Diseño y desarrollo de una revista digital en WordPress, gestionando su estructura, contenidos y experiencia de usuario.</li>
+							<li>Gestión simultánea de múltiples proyectos, coordinación con clientes y cumplimiento de plazos de entrega.</li>
+						</ul>
+						<h4><span>Ilerna</span> 2025</h4>
+						<h5>Desarrollador Web Full Stack PHP/Laravel</h5>
+						<p>Proyecto de desarrollo de una aplicación web para la gestión de plazas de prácticas empresariales.</p>
+						<h6>Funciones:</h6>
+						<ul>
+							<li>Desarrollo de aplicación web de gestión de prácticas empresariales utilizando Laravel, PHP, MySQL, HTML, CSS y JavaScript.</li>
+							<li>Implementación de arquitectura MVC, autenticación de usuarios y operaciones CRUD.</li>
+							<li>Utilización de Git para el control de versiones y gestión del código fuente</li>
+						</ul>
+						<h4><span>Tragsatec</span> 2026</h4>
+						<h5>Técnico de Digitalización Documental y Metadatación</h5>
+						<p>Proyecto de transformación digital orientado a la digitalización y gestión documental de archivos judiciales de las Islas Canarias.</p>
+						<h6>Funciones:</h6>
+						<ul>
+							<li>Gestión documental.</li>
+							<li>Metadatación e indexación documental.</li>
+							<li>Digitalización de documentos.</li>
+							<li>Control de calidad de datos.</li>
+							<li>Organización y recuperación de información.</li>
+							<li>Tratamiento de grandes volúmenes de datos.</li>
+							<li>Transformación digital.</li>
+							<li>Protección y confidencialidad de la información.</li>
+						</ul>
+					</div>	
+				</div>				
+			</div>
+		</div>
+	</div>
 
-        <!--********************MI CURRICULUM**********************-->
+	<!--***********PORTFOLIO WEB************-->
 
-        <img src="views/img/cvEloySantamaria.png" id="containerMyCV">   
-        
-        <!--********************PORTFOLIO WEB**********************-->
+	<div id="containerPortfolioWeb">
+		<div id="backgroundPortfolioWeb">
+			<h1>Portfolio Web</h1>
+			<div class="rowPortfolioWeb">
+				<div>
+					<iframe src="https://www.youtube.com/embed/aLKvapexmxQ?si=hz_-5eyoKt5gv23o" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+					<h2>Web Campeones de Pelota</h2>
+					<p>Página web realizada en el año 2016 usando tecnologías HTML, CSS, PHP 7.0 y Wordpress para la revista "Campeones de Pelota" que yo diseñaba y maquetaba para la empresa Color Digital Santamaría S.L.</p>
+					<a href="https://github.com/esantamaria1984/CampeonesDePelota" target="_blank">GitHub Campeones de Pelota</a>
+				</div>
+				<div>
+					<iframe src="https://www.youtube.com/embed/MblnLMOGwyA?si=s5vIiwu6BoKBCk_U" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+					<h2>CRM de Gestión de Plazas para Empresa Educativa</h2>
+					<p>Aplicación web realizada en 2025 usando tecnologías HTML, CSS, JavaScript, PHP, Laravel 12 y MySQL. Aplicación realizada para empresa del sector educativo para la gestión de plazas de alumnos en practicas.</p>
+					<a href="https://github.com/esantamaria1984/CRM-Education-Company" target="_blank">GitHub CRM Gestión de Plazas</a>
+				</div>
+				<div>
+					<iframe src="https://www.youtube.com/embed/0DdCR79ZLhw?si=-Sn3WRt79weIuXVw" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+					<h2>Aplicación Web de Gestión de Restaurantes</h2>
+					<p>Aplicación Web realizada en 2025 consistente en un CRUD usando tecnologías HTML, CSS, JavaScript, PHP, Symfony, MySQL y Docker. La aplicación esta diseñada para la gestión de datos de empresas de restauración.</p>
+					<a href="https://github.com/esantamaria1984/app-restaurant" target="_blank">GitHub Aplicación Gestión de Restaurantes</a>
+				</div>
+			</div>
+			<div class="rowPortfolioWeb">
+				<div id="contacolor">
+					<img src="views/img/logoContacolor.png" id="logoContacolor">
+					<p>Aplicación actualmente en desarrollo utilizando tecnologías HTML, CSS, JavaScript, React, PHP, Laravel, y MySQL. El objetivo de esta aplicación es la gestión de clientes, proveedores y costes para la creación de presupuestos de una empresa del sector de las Artes Gráficas.</p>
+				</div>
+			</div>
+		</div>
+	</div>
 
-        <div id="backgroundPortfolioWeb">
-            <div id="portfolioWeb">
-                <h1>Portfolio Web</h1>
-                <div class="row">
-                    <div>
-                        <iframe src="https://www.youtube.com/embed/aLKvapexmxQ?si=hz_-5eyoKt5gv23o" title="YouTube video player" 
-                        frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
-                        referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-                        <h2>Web<br>Campeones de Pelota</h2>
-                        <p>
-                            Página web realizada en el año 2016 usando tecnologías HTML, CSS, PHP 7.0 y Wordpress para la revista
-                            "Campeones de Pelota" que yo diseñaba y maquetaba para la empresa Color Digital Santamaría S.L.
-                        </p>
-                        <a href="https://github.com/esantamaria1984/CampeonesDePelota" id="linkCampeones" target="_blank">Repositorio GitHub Campeones de Pelota</a>
-                    </div>
-                    <div>
-                        <iframe src="https://www.youtube.com/embed/MblnLMOGwyA?si=s5vIiwu6BoKBCk_U" title="YouTube video player" 
-                        frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
-                        referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-                        <h2>CRM de Gestión de Plazas para Empresa Educativa</h2>
-                        <p>
-                            Aplicación web realizada en 2025 usando tecnologías HTML, CSS, JavaScript, PHP, Laravel 12 y MySQL. 
-                            Aplicación realizada para empresa del sector educativo como ayuda para la gestión de plazas de alumnos en practicas.
-                        </p>
-                        <a href="https://github.com/esantamaria1984/CRM-Education-Company" target="_blank">Repositorio GitHub CRM Gestión de Plazas</a>
-                    </div>
-                    <div>
-                        <iframe src="https://www.youtube.com/embed/0DdCR79ZLhw?si=-Sn3WRt79weIuXVw" title="YouTube video player" 
-                        frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
-                        referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-                        <h2>Aplicación Web de Gestión de Restaurantes</h2>
-                        <p>
-                            Aplicación Web realizada en 2025 consistente en un CRUD usando tecnologías HTML, CSS, JavaScript, PHP, 
-                            Symfony, MySQL y Docker. La aplicación esta diseñada para la gestión de datos de empresas de restauración.
-                        </p>
-                        <a href="https://github.com/esantamaria1984/app-restaurant" target="_blank">Repositorio GitHub Aplicación Gestión de Restaurantes</a>
-                    </div>
-                </div>
-                <div class="row">
-                    <div id="contacolor">
-                        <img src="views/img/logoContacolor.png" alt="Logo Contacolor" id="logoContacolor">
-                        <p>
-                            Aplicación actualmente en desarrollo utilizando tecnologías HTML, CSS, JavaScript, React, PHP, Laravel, 
-                            y MySQL. El objetivo de esta aplicación es la gestión de clientes, proveedores y costes para la creación de
-                            presupuestos de una empresa del sector de las Artes Gráficas.
-                        </p>
-                    </div>
-                </div>
-            </div>
-        </div>
+	<script src="views/js/menu.js"></script>
 
-        <!--********************PORTFOLIO DISEÑO GRÁFICO**********************-->
-
-        <div id="backgroundGraphicDesign">
-            <div id="portfolioGraphicDesign">
-                <h1>Portfolio Diseño Gráfico</h1>
-                <div id="typeDesign" class="visibleDesign">
-                    <div>
-                        <h2 id="brandsButton">Logotipos y Marcas</h2>
-                        <h2 id="cardsButton">Tarjetas</h2>
-                        <h2>Dípticos y Trípticos</h2>
-                        <h2>Flyers</h2>
-                    </div>
-                    <div>
-                        <h2>Cartelería</h2>
-                        <h2>Cartas de Menú</h2>
-                        <h2>Etiquetas</h2>
-                        <h2>Packaging</h2>
-                    </div>
-                    <div>
-                        <h2>Expositores</h2>
-                        <h2>Revistas</h2>
-                        <h2>Vehículos</h2>
-                        <h2>Otros</h2>
-                    </div>
-                </div>
-                <div id="brands">
-                    <h1>Logotipos y Marcas</h1>
-                    <div class="rowBrands">
-                        <div>
-                            <img src="views/img/logotiposMarcas/logoAmerica.png" alt="Logo América" id="america">
-                            <p>Marca de bebidas y alimentación latina</p>
-                        </div>
-                        <div>
-                            <img src="views/img/logotiposMarcas/logoTesoroNatural.png" alt="Logo Tesoro Natural" id="tesoroNatural">
-                            <p>Marca de bebidas<br>y alimentación saludable<br>de origen latino</p>
-                        </div>
-                        <div>
-                            <img src="views/img/logotiposMarcas/logoDonPedro.png" alt="Logo Don Pedro" id="donPedro">
-                            <p>Marca del producto<br>"Leche de Coco"<br>de origen latino</p>
-                        </div>
-                        <div>
-                            <img src="views/img/logotiposMarcas/logoAmazonia.png" alt="Logo Amazonia" id="amazonia">
-                            <p>Marca de zumos<br>tropicales</p>
-                        </div>
-                    </div>
-                    <div class="rowBrands">
-                        <div>
-                            <img src="views/img/logotiposMarcas/logoDelHuerto.png" alt="Logo Del Huerto" id="delHuerto">
-                            <p>Marca de productos<br>gourmet de origen latino</p>
-                        </div>
-                        <div>
-                            <img src="views/img/logotiposMarcas/logoNaturandina.png" alt="Logo Naturandina" id="naturandina">
-                            <p>Marca de alimentación<br>latina</p>
-                        </div>
-                        <div>
-                            <img src="views/img/logotiposMarcas/logoColorDigital.png" alt="Logo Color Digital" id="colorDigital">
-                            <p>Logotipo empresa<br>especializada<br>en impresión digital</p>
-                        </div>
-                        <div>
-                            <img src="views/img/logotiposMarcas/logoHealthyFoods.png" alt="Logo Healthy Foods" id="healthyFoods">
-                            <p>Logotipo empresa<br>importadora<br>de alimentación latina</p>
-                        </div>
-                    </div>
-                    <div class="rowBrands">
-                        <div>
-                            <img src="views/img/logotiposMarcas/logoCadisa.png" alt="Logo Cadisa" id="cadisa">
-                            <p>Logotipo empresa de climatización de edificios</p>
-                        </div>
-                        <div>
-                            <img src="views/img/logotiposMarcas/logoCadisaNatureEnergy.png" alt="Logo Cadisa Nature Energy" id="cadisaNatureEnergy">
-                            <p>Logotipo de<br>energías renovables<br>para empresa de<br>climatización</p>
-                        </div>
-                        <div>
-                            <img src="views/img/logotiposMarcas/logoMontanera.png" alt="Logo Montanera" id="montanera">
-                            <p>Marca de jamones<br>de origen extremeño</p>
-                        </div>
-                        <div>
-                            <img src="views/img/logotiposMarcas/logosJIOMCC.png" alt="Logo JIO & MCC" id="JIOMCC">
-                            <p>Logotipo de empresa promotora de contrucción</p>
-                        </div>
-                    </div>
-                    <p class="back">Volver</p>
-                </div>
-                <div id="cards">
-                    <h1>Tarjetas</h1>
-                    <div class="rowCards">
-                        <div>
-                            <img src="views/img/tarjetas/taxiSoulPequeno.png" alt="Tarjeta Taxi Soul" class="cardImage">
-                            <div class="bigImage">
-                                <p class="x">X</p>
-                                <img src="views/img/tarjetas/taxiSoulGrande.png" alt="Tarjeta Taxi Soul" class="cardImageBig"> 
-                            </div>
-                        </div>
-                        <div>
-                            <img src="views/img/tarjetas/raquelPequeno.png" alt="Tarjeta Adiestradora Canina Raquel" class="cardImage">
-                            <div class="bigImage">
-                                <p class="x">X</p>
-                                <img src="views/img/tarjetas/raquelGrande.png" alt="Tarjeta Adiestradora Canina Raquel" class="cardImageBig"> 
-                            </div>
-                        </div>
-                        <div>
-                            <img src="views/img/tarjetas/evaProlPequeno.png" alt="Tarjeta Peluquería EvaProl" class="cardImage">
-                            <div class="bigImage">
-                                <p class="x">X</p>
-                                <img src="views/img/tarjetas/evaProlGrande.png" alt="Tarjeta Peluquería EvaProl" class="cardImageBig"> 
-                            </div>
-                        </div>
-                    </div>
-                    <div class="rowCards">
-                        <div>
-                            <img src="views/img/tarjetas/ferriPequeno.png" alt="Tarjeta Asesoria Ferri" class="cardImage">
-                            <div class="bigImage">
-                                <p class="x">X</p>
-                                <img src="views/img/tarjetas/ferriGrande.png" alt="Tarjeta Asesoria Ferri" class="cardImageBig"> 
-                            </div>
-                        </div>
-                        <div>
-                            <img src="views/img/tarjetas/extensionmaniaPequeno.png" alt="Tarjeta Extensionmanía" class="cardImage">
-                            <div class="bigImage">
-                                <p class="x">X</p>
-                                <img src="views/img/tarjetas/extensionmaniaGrande.png" alt="Tarjeta Extensionmanía" class="cardImageBig"> 
-                            </div>
-                        </div>
-                        <div>
-                            <img src="views/img/tarjetas/mericaPequeno.png" alt="Tarjeta Mérica Foods" class="cardImage" class="merica">
-                            <div class="bigImage">
-                                <p class="x">X</p>
-                                <img src="views/img/tarjetas/mericaGrande.png" alt="Tarjeta Mérica Foods" class="cardImageBig"> 
-                            </div>
-                        </div>
-                    </div>
-                    <p class="back">Volver</p>    
-                </div>
-            </div>
-        </div>
-
-    </div>
-
-    <script src="views/js/indexDesktop.js"></script>
 </body>
 </html>

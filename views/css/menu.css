@@ -1,0 +1,171 @@
+@import url('https://fonts.googleapis.com/css2?family=Antonio:wght@100..700&family=Audiowide&family=Chau+Philomene+One:ital@0;1&family=Indie+Flower&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+body {
+	background-color: #EEEEF0;
+	margin: 0;
+	height: 100%;
+}
+
+html {
+	font-size: 25px;
+}
+
+/***********MENÚ**********/
+
+#containerMenu {
+	background-color: #0088CE;
+	width: 20%;
+	height: 100vh;
+	text-align: center;
+	float: left;
+}
+
+#photoEloy {
+	width: 70%;
+	margin-top: 10vh;
+	border-radius: 50%;
+	border: 3px solid white;
+	box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.3);
+}
+
+#containerMenu > p {
+	color: white;
+	font-family: "Indie Flower", cursive;
+	font-size: clamp(1rem, 3vw, 1.2rem);
+}
+
+#containerMenu > ul {
+	margin-top: 5vh;
+}
+
+#containerMenu ul {
+	color: white;
+	list-style: none;
+	padding: 0;
+	font-family: "Indie Flower", cursive;
+	font-size: clamp(1rem, 3vw, 1.2rem);
+	line-height: 5vh;	
+}
+
+#containerMenu li:hover {
+    cursor: pointer;
+    background-color: rgb(164, 246, 246);
+    color:#0088CE;
+}
+
+#containerMenu > ul > li > ul {
+	background-color: rgb(249, 204, 0);
+	color: white;
+}
+
+#containerMenu > ul > li > ul > li:hover {
+	background-color: rgb(249, 247, 217);
+	color: rgb(249, 204, 0);
+}
+
+#submenu {
+	overflow: hidden;
+	max-height: 0;
+	transition: max-height 0.5s ease;
+}
+
+#submenu.open {
+	max-height: 10vh;
+}
+
+#hamburger {
+    position:fixed;
+    top:2vh;
+    left:clamp(10px, 10vw, 20px);
+    z-index:1001;
+    font-size: clamp(1rem, 3vw, 1.2rem);
+    color:white;
+    background:#0088CE;
+    width:6vw;
+    height:6vh;
+    display:none;
+    justify-content:center;
+    align-items:center;
+    cursor:pointer;
+    border-radius:8px;
+}
+
+/***********MENU RESOLUTION: 1440px**********/
+
+@media(max-width: 1440px) {
+
+	#containerMenu {
+		width: 30%;
+	}
+
+	#submenu.open {
+		max-height: 10vh;
+	}
+
+}
+
+/***********MENU RESOLUTION: 1024px**********/
+
+@media(max-width: 1024px) {
+
+	#containerMenu {
+	    width: 100%;
+	    height: 100%;
+	    float: none;
+	    padding-top: 10vh;
+	}
+
+	#mobileHeader {
+	    display: flex;
+	    height: 10vh;
+	    padding-left: 12%;
+	    background-color: #0088CE;
+        display: flex;
+        align-items: center;
+        z-index: 1000;
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+	}
+
+	#hamburger {
+	    display: flex;
+	}
+
+	#photoEloy, #containerMenu>p {
+	    display: none;
+	}
+
+	#mainMenu {
+		position: fixed;
+        top: 10vh;
+        left: 0;
+        width: 100%;
+		overflow: hidden;
+	    max-height: 0;
+	    transition: max-height 0.7s ease;
+	    margin: 0;
+        padding: 0;
+	    background-color: #0088CE;
+	    z-index: 999;
+	}
+
+	#mainMenu.open {
+	    display: block;
+	    max-height: 500px;
+	}
+
+	#containerMenu > ul {
+		margin-top: 0;
+	}
+
+	#submenu.open {
+		max-height: 14vh;
+	}
+
+}
+
+
+
+

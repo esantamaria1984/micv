@@ -1,0 +1,38 @@
+/***********QUIEN SOY**********/
+
+#containerWhoIAm {
+	display: none;
+	justify-content: center;
+	align-items: center;
+	min-height: 100vh;
+}
+
+#containerWhoIAm.visible {
+	display: flex;
+}
+
+#backgroundWhoIAm {
+	background-color: white;
+	width: 90%;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	box-shadow: 7px 7px 7px rgba(0, 0, 0, 0.2);
+}
+
+#letterWhoIAm {
+	font-size: clamp(0.85rem, 1.8vw, 0.95rem);
+	font-family: "Indie Flower", cursive;
+	width: 95%;
+}
+
+#letterWhoIAm > h1 {
+	margin: 0;
+	color:#0088CE;
+	text-align: center;
+	margin-top: 2vh;
+}
+
+#letterWhoIAm > p {
+	text-align: justify;
+}

@@ -1,0 +1,240 @@
+/***********MI CURRICULUM**********/
+
+#containerMyCV {
+	display: none;
+	justify-content: center;
+	height: 100vh;
+}
+
+#containerMyCV.visible {
+	display: flex;
+}
+
+#backgroundMyCV {
+	font-family: "Roboto", sans-serif;
+	width: 100%;
+	height: 100vh;
+	display: flex;
+	flex-direction: column;
+}
+
+#titleMyCV {
+	background-color: rgba(0, 135, 206, 0.3);
+	text-align: center;
+	height: 13vh;
+}
+
+#titleMyCV h1 {
+	margin: 0;
+	padding-top: 2vh;
+	padding-bottom: 0.7vh;
+	font-size: clamp(1rem, 2vw, 2rem);
+	color:#0088CE;
+}
+#titleMyCV h2 {
+	margin: 0;
+	font-size: clamp(0.75rem, 1.5vw, 0.85rem);
+	font-weight: 300;
+	padding-bottom: 2vh;
+	color:#0088CE;
+}
+
+#containerDataMyCV {
+	font-size: clamp(0.56rem, 3vw, 0.76rem);
+	display: flex;
+	flex-direction: row;
+	flex: 1;
+	overflow: hidden;
+}
+
+#containerDataMyCV ul {
+	list-style: none;
+	padding: 0;
+}
+
+#column1DataMyCV {
+	width: 35%;
+	padding-left: 2%;
+	background-color: #D6D6D6;
+	height: 100%;
+	overflow-y: auto;
+}
+
+#column1DataMyCV h3, #column1DataMyCV h4, #column1DataMyCV span {
+	color: #0088CE;
+}
+
+#column1DataMyCV span {
+	font-weight: 800;
+}
+
+#column1DataMyCV > ul {
+	margin-right: 2%;
+}
+
+#column2DataMyCV {
+	width: 65%;
+	margin-right: 2%;
+	margin-left: 2%;
+	font-size: clamp(0.56rem, 3vw, 0.76rem);
+	height: 100%;
+	overflow-y: auto;
+}
+
+#column2DataMyCV h3 {
+	color: #0088CE;
+}
+
+#column2DataMyCV h4 {
+	margin-bottom: 0;
+	font-size: clamp(0.56rem, 3vw, 0.76rem);
+	color: #0088CE;
+}
+
+#column2DataMyCV h5 {
+	margin-top: 0;
+	font-size: clamp(0.56rem, 3vw, 0.76rem);
+	font-weight: 400;
+}
+
+#column2DataMyCV h6 {
+	font-size: clamp(0.56rem, 3vw, 0.76rem);
+	margin-bottom: 0;
+	margin-top: 0;
+}
+
+#column2DataMyCV p {
+	text-align: justify;
+}
+
+#containerSubcolumnsDataMyCV {
+	display: flex;
+	flex-direction: row;
+}
+
+#subcolumn2DataMyCV {
+	margin-left: 4%;
+	margin-right: 4%;
+}
+
+#subcolumn2DataMyCV ul {
+	margin: 0;
+	margin-bottom: 1vh;
+}
+
+#subcolumn2DataMyCV h4 {
+	margin: 0;
+}
+
+/***********MI CURRICULUM RESOLUTION: 1440px**********/
+
+@media(max-width: 1440px) {
+
+	#titleMyCV {
+		height: 11vh;
+	}
+
+}
+
+/***********MI CURRICULUM RESOLUTION: 1220px**********/
+
+@media(max-width: 1220px) {
+
+	#column1DataMyCV {
+		width: 45%;
+	}
+
+	#column2DataMyCV {
+		width: 55%;
+	}
+
+}
+
+/***********MI CURRICULUM RESOLUTION: 1024px**********/
+
+@media(max-width: 1024px) {
+
+	#containerDataMyCV {
+		flex-direction: column;
+		overflow: visible;
+	}
+
+	#column1DataMyCV, #column2DataMyCV{
+        width: 100%;
+        height: auto;
+        overflow: visible;
+    }
+
+    #column1DataMyCV {
+    	text-align: center;
+    	padding-left: 0;
+    }
+
+    #column1DataMyCV > ul {
+		margin-right: 0;
+	}
+
+	#column2DataMyCV {
+		margin-right: 0;
+		margin-left: 0;
+		text-align: center;
+		display: flex;
+		justify-content: center;
+	}
+
+	#column2DataMyCV p {
+		text-align: center;
+	}
+
+	#containerColumn2DataMyCV {
+		width: 95%;
+	}
+
+    #containerSubcolumnsDataMyCV {
+		display: flex;
+		flex-direction: row;
+		justify-content: center;
+	}
+
+	#subcolumn1DataMyCV {
+		width: 40%;
+	}
+
+	#subcolumn2DataMyCV {
+		margin-left: 0;
+		margin-right: 0;
+		width: 40%;
+	}
+
+}
+
+/***********MI CURRICULUM RESOLUTION: 680px**********/
+
+@media(max-width: 680px) {
+
+	#titleMyCV {
+		height: 20vh;
+	}
+
+}
+
+/***********MI CURRICULUM RESOLUTION: 680px**********/
+
+@media(max-width: 680px) {
+
+	#titleMyCV {
+		height: 20vh;
+	}
+
+	#containerColumn1DataMyCV {
+		width: 95%;
+	}
+
+	#column1DataMyCV {
+		display: flex;
+		justify-content: center;
+	}
+
+}
+
+
