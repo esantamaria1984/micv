@@ -78,16 +78,48 @@ iframe {
     height: 25vh;
 }
 
+.rowPortfolioWeb2 {
+	display: flex;
+	align-items: center;
+	gap: 2vw;
+	margin-top: 5vh;
+	margin-bottom: 5vh;
+	justify-content: center;
+}
+
 #contacolor {
     display: flex;
     flex-direction: column;
     align-items: center;
-    width: 100%;
+    width: 33%;
 }
 
 #contacolor > img {
-    width: 25%;
+    width: 70%;
 }
+
+#webOrtma {
+	width: 33%;
+}
+
+#webOrtma > img {
+	width: 100%;
+}
+
+/***********RESOLUTION 1440PX PORTFOLIO WEB**********/
+
+@media(max-width: 1440px) {
+
+	#contacolor {
+	    width: 50%;
+	}
+
+	#webOrtma {
+		width: 50%;
+	}
+
+}
+
 
 /***********RESOLUTION 1024PX PORTFOLIO WEB**********/
 
@@ -131,7 +163,24 @@ iframe {
 	}
 
 	#contacolor > img {
-	    width: 35%;
+	    width: 50%;
+	}
+
+	.rowPortfolioWeb2 {
+		flex-direction: column;
+		align-items: center;
+	}
+
+	#webOrtma {
+		width: 80%;
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+		margin-bottom: 5vh;
+	}
+
+	#webOrtma > img {
+		width: 70%;
 	}
 
 }
@@ -151,6 +200,10 @@ iframe {
 
 	#contacolor > img {
 	    width: 45%;
+	}
+
+	#webOrtma > img {
+		width: 100%;
 	}
 
 }
